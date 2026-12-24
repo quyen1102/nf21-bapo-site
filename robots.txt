@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quyen1102.github.io/nf21-bapo-site/sitemap.xml
