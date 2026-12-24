@@ -149,6 +149,10 @@ footer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; pad
 .page { max-width: 760px; margin: auto; padding: clamp(40px, 7vw, 88px) var(--edge) 72px } .page h1 { font-size: clamp(2.125rem, 5vw, 3.5rem) } .page h1 ~ p { margin-top: 16px } .date { color: var(--corn); font-weight: 700 } .lead { font-size: 1.25rem }
 .page section { padding: 44px 0 0 } .page h2 { font-size: 1.5rem; letter-spacing: 0 } .page section p { margin-top: 10px; color: var(--soft); overflow-wrap: anywhere } .page .pill { margin-top: 28px }
 
+/* Inside the app, which shows its own title and way back. */
+html.in-app { font: -apple-system-body }
+.in-app :is(.bar, footer, .skip, h1) { display: none } .in-app .page { padding-top: 24px } .in-app .page > p:first-of-type { margin-top: 0 }
+
 @media (max-width: 1000px) { .bar nav { display: none } }
 @media (max-width: 799px) {
   .hero, .faq { grid-template-columns: 1fr } .hero { gap: 40px } .stage .phone { height: auto; width: min(290px, 70vw) } .friend { left: -24%; width: 56% }
